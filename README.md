@@ -7,9 +7,9 @@
 
 - 💬 Ask me about **Building pixel-perfect UIs, design-to-code workflows**
 
-- 📫 How to reach me **rithesh26kumar@gmail.com**
+- 📫 How to reach me: message me on [LinkedIn](https://linkedin.com/in/contactritheshkumar)
 
-- 📄 Know about my experiences [View Resume](https://drive.google.com/file/d/1CrGodeJB5iiZ7lrF7mX3hSAy5yLniiyM/view?usp=sharing)
+- 📄 Know about my experiences: see my [portfolio](https://www.cr8vrithesh.me) or ask me for my resume on LinkedIn
 
 - ⚡ Fun fact **I can design a sleek UI faster than my coffee cools down ☕🎨**
 

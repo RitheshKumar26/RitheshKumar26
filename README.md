@@ -23,6 +23,9 @@
 
 
 # 🌍 Open Source Contributions:
+- **ApexCharts** (apexcharts/apexcharts.js): made each stacked area fill only the band between its own line and the series below it, instead of reaching down to the baseline. [#5468](https://github.com/apexcharts/apexcharts.js/pull/5468)
+- **React Spectrum** (adobe/react-spectrum): made selecting a radio notify a surrounding form's `onChange`, as a native radio group does. [#11111](https://github.com/adobe/react-spectrum/pull/11111)
+- **Style Dictionary** (style-dictionary/style-dictionary): fixed the `scss/map-flat` format so comma-separated values (such as font stacks) stay one value in the Sass map. [#1822](https://github.com/style-dictionary/style-dictionary/pull/1822)
 - **Material UI** (mui/material-ui): fixed the App Bar demos so the app bar's shadow isn't hidden by page content below it. [#50027](https://github.com/mui/material-ui/pull/50027)
 
 # 💻 Tech Stack:

@@ -23,6 +23,7 @@
 
 
 # 🌍 Open Source Contributions:
+- **Material UI** (mui/material-ui): fixed `ScopedCssBaseline` so components inside it keep their own `box-sizing`. [#50034](https://github.com/mui/material-ui/pull/50034)
 - **Chart.js** (chartjs/Chart.js): corrected four default values in the docs (tick padding, radial point label font, bubble border width and tooltip box padding) that didn't match the code. [#12625](https://github.com/chartjs/Chart.js/pull/12625)
 - **ApexCharts** (apexcharts/apexcharts.js): made each stacked area fill only the band between its own line and the series below it, instead of reaching down to the baseline. [#5468](https://github.com/apexcharts/apexcharts.js/pull/5468)
 - **React Spectrum** (adobe/react-spectrum): made selecting a radio notify a surrounding form's `onChange`, as a native radio group does. [#11111](https://github.com/adobe/react-spectrum/pull/11111)

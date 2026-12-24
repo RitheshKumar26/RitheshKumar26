@@ -23,6 +23,7 @@
 
 
 # 🌍 Open Source Contributions:
+- **i18next** (i18next/i18next): fixed `returnObjects` so keys that contain the namespace separator (such as `9:00`) keep their translation. [#2499](https://github.com/i18next/i18next/pull/2499)
 - **Slate** (ianstormtaylor/slate): fixed adding a link across paragraphs so a paragraph the selection only touches at its edge is left unchanged. [#6463](https://github.com/ianstormtaylor/slate/pull/6463)
 - **Material UI** (mui/material-ui): fixed `ScopedCssBaseline` so components inside it keep their own `box-sizing`. [#50034](https://github.com/mui/material-ui/pull/50034)
 - **Chart.js** (chartjs/Chart.js): corrected four default values in the docs (tick padding, radial point label font, bubble border width and tooltip box padding) that didn't match the code. [#12625](https://github.com/chartjs/Chart.js/pull/12625)

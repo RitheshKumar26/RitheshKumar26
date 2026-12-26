@@ -23,6 +23,7 @@
 
 
 # 🌍 Open Source Contributions:
+- **wavesurfer.js** (katspaugh/wavesurfer.js): fixed the `loading` event so its progress no longer goes over 100% for compressed audio files. [#4513](https://github.com/katspaugh/wavesurfer.js/pull/4513)
 - **i18next** (i18next/i18next): fixed `returnObjects` so keys that contain the namespace separator (such as `9:00`) keep their translation. [#2499](https://github.com/i18next/i18next/pull/2499)
 - **Slate** (ianstormtaylor/slate): fixed adding a link across paragraphs so a paragraph the selection only touches at its edge is left unchanged. [#6463](https://github.com/ianstormtaylor/slate/pull/6463)
 - **Material UI** (mui/material-ui): fixed `ScopedCssBaseline` so components inside it keep their own `box-sizing`. [#50034](https://github.com/mui/material-ui/pull/50034)
